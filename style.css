@@ -1,0 +1,84 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    outline: none;
+    scroll-behavior: smooth;
+}
+
+:root{
+    --bgcolor:#F7F9FD;
+    --border:#F5F5F5 2px solid;
+    --font:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    text-align: center;
+}
+
+.nav {
+    text-align: center;
+    height: 10vh;
+    width: 100%;
+    background-color:var(--bgcolor) ;
+    border-bottom: var(--border);
+    padding: 1rem;
+
+}
+
+.nav a {
+    padding: 0.5rem;
+    text-decoration: none;
+    color: black;
+    font-size: 15px;
+    font-weight: 400;
+    font-family: var(--font);
+}
+
+button{
+    background-image: linear-gradient(90deg,#3B62D7,#062582);
+    color: white;
+    border: none;
+    border-radius: 0.2rem;
+    padding: 0.5rem 1.3rem;
+    font-size: 23px;
+    font-weight: 400;
+    
+}
+
+.bt{
+    padding: 2rem;
+}
+
+h2{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+    padding-bottom: 0.6rem;
+}
+
+
+p{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 23px;
+    font-weight: 400;
+    padding-bottom: 0.1rem;
+}
+
+progress{
+    accent-color: green;
+    height: 1.5rem;
+    width: 15rem;
+}
+
+.footer{
+    margin-top: 3rem;
+}
+
+
+.footer p{
+    font-family: poppins;
+    font-size: 1rem;
+
+}
